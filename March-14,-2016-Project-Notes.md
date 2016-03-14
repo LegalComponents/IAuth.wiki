@@ -9,7 +9,7 @@
 
 * Comment: I think the best scope in both Google and GitHub is file management (create/modify/delete files in Drive and/or a Repo, accordingly).  Specifically, I think the file permission should be used initially to deliver a copy of the user's profile in JSON. This will create enough variety of common scenarios to base a good set of contract clauses upon.  
 
-Also, later today (after a little nap time) I'll be visiting with people at MIT CSAIL who run our OpenID Connect service to learn exactly how to register protected resources on our servers and issue new scopes for apps to access that resources.  I think this will allow us to customize some perfect example OAuth 2 scopes and IAuth contract terms to make a very compelling demo.  If possible, I'll also set up the MIT custom scope to enable the same "create/modify/delete" file management permission on some directory or other of the account holder.  
+* Also, later today (after a little nap time) I'll be visiting with people at MIT CSAIL who run our OpenID Connect service to learn exactly how to register protected resources on our servers and issue new scopes for apps to access that resources.  I think this will allow us to customize some perfect example OAuth 2 scopes and IAuth contract terms to make a very compelling demo.  If possible, I'll also set up the MIT custom scope to enable the same "create/modify/delete" file management permission on some directory or other of the account holder.  
 
 > Question: Some ideas on https://github.com/LegalComponents/IAuth/issues/6 can help me in the implementation
 
